@@ -230,7 +230,7 @@ func DoUpdate(c *cli.Context, post []byte, friendlyID, token, font string, code 
 		if u != nil {
 			cl.SetToken(u.AccessToken)
 		} else {
-			return fmt.Errorf("You must either provide and edit token or log in to delete a post.")
+			return fmt.Errorf("You must either provide an edit token or log in to update a post.")
 		}
 	}
 
@@ -265,7 +265,7 @@ func DoDelete(c *cli.Context, friendlyID, token string) error {
 		if u != nil {
 			cl.SetToken(u.AccessToken)
 		} else {
-			return fmt.Errorf("You must either provide and edit token or log in to delete a post.")
+			return fmt.Errorf("You must either provide an edit token or log in to delete a post.")
 		}
 	}
 
